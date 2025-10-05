@@ -1,5 +1,5 @@
 # Hardware
-* Atari ST520
+* Atari ST520FM
 * Ratón
 # Software
 * Midnight Resistance
