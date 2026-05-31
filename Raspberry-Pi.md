@@ -16,3 +16,6 @@
 * [Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero/)
 # EOL
 * [Raspberry Pi USB WiFi Dongle](https://www.raspberrypi.com/products/raspberry-pi-usb-wifi-dongle/)
+* * BCM43143 chipset
+* * 802.11b/g/n
+* * 150Mbps maximum throughput
