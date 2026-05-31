@@ -5,8 +5,9 @@
 # Raspberry Pi 3
 * [Raspberry Pi 3](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/)
 # Raspberry Pi 2
+[Raspberry Pi 2 Model B](https://www.raspberrypi.com/products/raspberry-pi-2-model-b/)
 # Raspberri Pi 1
-# Raspberry Pi 0 W
+# Raspberry Pi Zero W
 [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)
-# RAspberry Pi Zero
+# Raspberry Pi Zero
 [Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero/)
