@@ -8,4 +8,5 @@
 # Raspberri Pi 1
 # Raspberry Pi 0 W
 [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)
-# RAspberry Pi 0
+# RAspberry Pi Zero
+[Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero/)
