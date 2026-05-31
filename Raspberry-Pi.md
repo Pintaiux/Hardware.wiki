@@ -19,4 +19,3 @@
 * * BCM43143 chipset
 * * 802.11b/g/n
 * * 150Mbps maximum throughput
-* * * <dszvf
