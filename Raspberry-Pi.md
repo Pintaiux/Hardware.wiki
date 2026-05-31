@@ -22,3 +22,4 @@
 * * BCM43143 chipset
 * * 802.11b/g/n
 * * 150Mbps maximum throughput
+* [Raspberry Pi 1, 2 and 3 Power Supply](https://www.raspberrypi.com/products/raspberry-pi-universal-power-supply/)
