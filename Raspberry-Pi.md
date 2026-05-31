@@ -14,7 +14,7 @@
 * [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)
 # Raspberry Pi Zero
 * [Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero/)
-# Periféricos
+# Peripherals
 * [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/)
 * [Raspberry Pi Mouse](https://www.raspberrypi.com/products/raspberry-pi-mouse/)
 # EOL
