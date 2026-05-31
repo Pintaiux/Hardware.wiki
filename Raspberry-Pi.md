@@ -14,3 +14,5 @@
 * [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)
 # Raspberry Pi Zero
 * [Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero/)
+# EOL
+* [Raspberry Pi USB WiFi Dongle](https://www.raspberrypi.com/products/raspberry-pi-usb-wifi-dongle/)
