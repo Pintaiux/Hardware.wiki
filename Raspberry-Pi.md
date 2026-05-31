@@ -1,5 +1,6 @@
 # Raspberry Pi 5
 * [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)
+* [Raspberry Pi 45W USB-C Power Supply](https://www.raspberrypi.com/products/45w-power-supply/)
 # Raspberry Pi 4
 * [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
 # Raspberry Pi 400
